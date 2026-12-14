@@ -14,7 +14,6 @@ Jinja2==3.1.6
 joblib==1.4.2
 jpype1==1.5.2
 kiwisolver==1.4.9
-Levenshtein==0.27.1
 MarkupSafe==3.0.2
 matplotlib==3.10.8
 nltk==3.9.1
@@ -25,7 +24,6 @@ pandas==2.2.3
 pillow==12.1.0
 pyparsing==3.3.1
 python-dateutil==2.9.0.post0
-python-Levenshtein==0.27.1
 pytz==2025.2
 RapidFuzz==3.13.0
 regex==2024.11.6

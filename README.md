@@ -78,6 +78,10 @@ To run the annotation extender:
 python src/main.py "<path to corpus (e.g., /input/entire_corpus.json)>"
 ```
 
+## License
+
+The source code (the Python scripts and notebooks) is licensed under the [MIT License](LICENSE). The corpus and all other data and documents in this repository are licensed under [CC BY 4.0](LICENSE-DATA). Versions up to v1.0.2 were released under GPL-3.0.
+
 ## Contact
 
 If you have any questions, suggestions or any feedback, you can contact the turkert21@itu.edu.tr

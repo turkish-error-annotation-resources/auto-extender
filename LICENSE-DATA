@@ -1,0 +1,13 @@
+Copyright (c) 2025-2026 Turkish Error Annotation Resources
+
+The corpus and all other data and documents in this repository are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+This covers every file except the source code, among them the corpus files
+(output/), the annotation exports (input/), the resources (resources/), the
+evaluation data (eval/), the tagset mapping schema and the documents (PDF
+files).
+
+The source code (the Python scripts and notebooks) is licensed under the MIT
+License; see LICENSE.

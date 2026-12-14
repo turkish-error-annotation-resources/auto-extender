@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.3 (2026-12-14)
+
+License update. The license now matches the one stated in the paper that describes the corpus: the source code is under the MIT License (`LICENSE`), and the corpus and all other data and documents are under CC BY 4.0 (`LICENSE-DATA`); `README.md` says so. Versions up to v1.0.2 were released under GPL-3.0.
+
+- No change to the corpus or to the behavior of the extender. The corpus files are those of v1.0.2.
+- Removed `Levenshtein` and `python-Levenshtein` from `requirements.txt`. No file has used them since the extender switched to UDPipe.
+
 ## v1.0.2 (2026-11-24)
 
 Archive fix. The Zenodo archive of v1.0.1 holds Git LFS pointer files instead of the two corpus files in `output/`. This version has the same data as v1.0.1, and its archive includes both files.
