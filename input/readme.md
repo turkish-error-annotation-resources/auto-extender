@@ -38,6 +38,10 @@ These files represent the combined versions of the corpora described above.
 * **Selection Logic:** For the Mini Corpus portion included in this file, the annotations from **Annotator #1** (`mini_corpus_annotator1.json`) were selected, as this annotator is designated as the expert.
 * **Total Tasks:** **672** learner essays (525 from Main + 147 from Mini).
 
+#### **`entire_corpus_v110.json`**
+* **Description:** The fixed version of `entire_corpus.json`, which the extender enriches from v1.1.0 on. `preprocessing/annotation_fixes.ipynb` writes it: it fixes errors in the annotations and two artifacts of the digitized texts, adds 99 capitalization annotations (see `CHANGELOG.md`), and leaves `entire_corpus.json` as it is.
+* **Total Tasks:** **672** learner essays, with 32,278 annotations.
+
 ### 4. Metadata
 The dataset includes a metadata file located in the `input` directory, providing demographic and task-specific details for the essays.
 
